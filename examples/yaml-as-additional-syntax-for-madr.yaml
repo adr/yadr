@@ -24,7 +24,7 @@ decision-outcome:
 
   chosen-option:
     link: YAML  # <!-- option 2 -->
-    justification: it is both human- and machine-readable."
+    justification: it is both human- and machine-readable.
 
   consequences:
     positive:
